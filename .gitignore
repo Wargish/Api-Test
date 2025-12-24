@@ -16,4 +16,4 @@ pnpm-debug.log*
 /.cache/
 /public/build/
 /.turbo/
-.svelte-kit/
+.svelte-kit/    
