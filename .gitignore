@@ -1,19 +1,30 @@
+# Dependencias
 node_modules/
-dist/
+
+# Variables de entorno
 .env
-.DS_Store
-.vscode/
-.idea/
-coverage/
+.env.local
+.env.development
+.env.production
+
+# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-/build/
-/.next/
-/out/
-/.nuxt/
-/.cache/
-/public/build/
-/.turbo/
-.svelte-kit/    
+*.log
+
+# Build / producción
+dist/
+build/
+
+# Cache
+.cache
+.parcel-cache
+
+# IDE / editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
